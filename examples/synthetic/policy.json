@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "required_tests":  [
+                           [
+                               "configuration",
+                               "config",
+                               "valid_config"
+                           ],
+                           [
+                               "configuration",
+                               "config",
+                               "blank_value"
+                           ],
+                           [
+                               "configuration",
+                               "config",
+                               "invalid_value"
+                           ],
+                           [
+                               "configuration",
+                               "config",
+                               "default_value"
+                           ]
+                       ],
+    "baseline_defects":  [
+                             {
+                                 "id":  [
+                                            "configuration",
+                                            "config",
+                                            "invalid_value"
+                                        ],
+                                 "status":  "failure",
+                                 "disposition":  "fix_required"
+                             }
+                         ],
+    "inventory":  {
+                      "oracle/config-tests.txt":  "test",
+                      "oracle/fixture.json":  "fixture",
+                      "oracle/test-settings.json":  "config"
+                  },
+    "run_profile":  "synthetic-python-config-profile-v1"
+}

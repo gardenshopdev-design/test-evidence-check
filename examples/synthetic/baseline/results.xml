@@ -1,0 +1,6 @@
+<testsuite name="configuration" tests="4" failures="1" errors="0" skipped="0">
+  <testcase classname="config" name="valid_config"/>
+  <testcase classname="config" name="blank_value"/>
+  <testcase classname="config" name="invalid_value"><failure message="Illustrative validation defect"/></testcase>
+  <testcase classname="config" name="default_value"/>
+</testsuite>

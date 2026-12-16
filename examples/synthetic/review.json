@@ -1,0 +1,17 @@
+{
+    "schema":  1,
+    "origin":  "synthetic-reviewer-record",
+    "policy_sha256":  "09581bcb556810d326b4374b50d27e9c74ab98c197a7aeeb438b77cdaaafe3f1",
+    "baseline":  {
+                     "subject":  "synthetic-config-example",
+                     "revision":  "baseline-v1",
+                     "origin":  "synthetic-record-baseline",
+                     "manifest_sha256":  "472b3208e7ed894928ad9f23afcf5936f2f8657e5b9c80a3c8e971d4de07f6cb"
+                 },
+    "candidate":  {
+                      "subject":  "synthetic-config-example",
+                      "revision":  "candidate-v1",
+                      "origin":  "synthetic-record-candidate",
+                      "manifest_sha256":  "9dbe1c1772940ce2e8731ad2848de0e2a5ca600a49d43b5117968d62b7b5ac21"
+                  }
+}

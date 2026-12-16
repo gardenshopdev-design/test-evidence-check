@@ -1,0 +1,1 @@
+Synthetic example record (baseline). No application tests were executed to produce these sample bytes.

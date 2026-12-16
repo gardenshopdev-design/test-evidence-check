@@ -1,0 +1,37 @@
+{
+    "schema":  1,
+    "role":  "baseline",
+    "subject":  "synthetic-config-example",
+    "revision":  "baseline-v1",
+    "origin":  "synthetic-record-baseline",
+    "files":  {
+                  "results.xml":  {
+                                      "kind":  "evidence",
+                                      "sha256":  "2c780c4e9428852b1d73f68fcc62f79a69859d55df1a97961f697256fb34f706"
+                                  },
+                  "run.json":  {
+                                   "kind":  "evidence",
+                                   "sha256":  "599e7bf0cdfecc37a464b198ac0536dd751c4751445a31b0a798277dc603deb4"
+                               },
+                  "stdout.txt":  {
+                                     "kind":  "evidence",
+                                     "sha256":  "ef4204e6b71be9a50f6ac744a579287dc8bfc27f241922060704febcbea6d395"
+                                 },
+                  "stderr.txt":  {
+                                     "kind":  "evidence",
+                                     "sha256":  "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+                                 },
+                  "oracle/config-tests.txt":  {
+                                                  "kind":  "test",
+                                                  "sha256":  "9779c3be87fd73ace6c3fe8ec0a0ac85c4fa625d76f1d13fcfc73a2818b4c40f"
+                                              },
+                  "oracle/fixture.json":  {
+                                              "kind":  "fixture",
+                                              "sha256":  "b39c7482ca1a98f5e95ed1843912ecbb8dc437e5dd491bf3a8bc28430cd55525"
+                                          },
+                  "oracle/test-settings.json":  {
+                                                    "kind":  "config",
+                                                    "sha256":  "dc0c5c6c3a2f6e0070e5c68364ee86bc8d8e479992c93bc8d02588d3f2f33f24"
+                                                }
+              }
+}
